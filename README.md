@@ -8,7 +8,7 @@ This is repo 5. The other four are its siblings:
 - Repo 3: https://github.com/mohdsohailbaig786-lab/nocredit-game-assets-3
 - Repo 4: https://github.com/mohdsohailbaig786-lab/nocredit-game-assets-4
 
-Files that are already in repos 1 to 4 (same file content) are not repeated here.
+Files that are already in repos 1 to 4 (same file content) are not repeated here, so a pack can be split between repos. Total in this repo: 1492 files, about 68 MB (plus README.md, ASSETS.md and LICENSE.md).
 
 ## Folders
 
