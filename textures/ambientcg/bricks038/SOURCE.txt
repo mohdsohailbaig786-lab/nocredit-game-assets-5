@@ -1,0 +1,7 @@
+Source: ambientCG.
+Asset page: https://ambientcg.com/view?id=Bricks038
+Download (1K JPG zip, anonymous): https://ambientcg.com/get?file=Bricks038_1K-JPG.zip
+Licence found: the asset page shows CC0 1.0 Universal. The ambientCG licence page (https://docs.ambientcg.com/license/) says CC0 1.0 Universal, attribution not required, commercial use allowed.
+Kept from the zip: colour, normal map (GL) and roughness, all 1K JPG. Renamed to color.jpg, normal_gl.jpg, roughness.jpg.
+Not kept: ambient occlusion, displacement, normal DX, .blend, .usdc, .mtlx and .tres files.
+Checked: 2026-12-30.

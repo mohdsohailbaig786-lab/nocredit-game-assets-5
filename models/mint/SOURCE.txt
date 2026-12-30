@@ -1,0 +1,7 @@
+Source: Mint (mint.gg), free 3D model library.
+Page: https://mint.gg/free-3d-models/auto-rickshaw
+Download (GLB, anonymous): https://mint.gg/free-3d-models/download/auto-rickshaw.glb
+Page text found: "Free realistic Auto Rickshaw 3D model, CC0. Download as GLB, FBX, OBJ, STL or USDZ ... 19,428 triangles, no sign-up."
+The Mint library notes also say CC0 1.0 for its free models.
+Only the GLB file is kept.
+Checked: 2026-12-30.

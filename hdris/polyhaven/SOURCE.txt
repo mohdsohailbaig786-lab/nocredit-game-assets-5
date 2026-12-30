@@ -1,0 +1,6 @@
+Source: Poly Haven.
+Asset page: https://polyhaven.com/a/art_studio
+Download (1K HDR, anonymous): https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/art_studio_1k.hdr
+Licence found: the asset page data says licence CC0 (https://creativecommons.org/publicdomain/zero/1.0/), copyright notice "CC0 1.0 Universal - public domain dedication, no attribution required". Licence page: https://polyhaven.com/license
+Artist shown on the page: Oliksiy Yakovlyev (credit not required).
+Checked: 2026-12-30.
