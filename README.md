@@ -16,7 +16,7 @@ Files that are already in repos 1 to 4 (same file content) are not repeated here
 |---|---|
 | art/ | Public domain paintings from museum open access programmes (Met and Cleveland Museum of Art) |
 | models/ | 3D models: Kenney racing kit, Kenney mini characters 2.0, KayKit Adventures characters, a free auto rickshaw |
-| ui/ | Kenney mobile controls (touch buttons, sticks, pads) that were not already in repos 1 to 4 |
+| ui/ | Kenney Mobile Controls 1.0 images (PNG, SVG, XML sheets) that were not already in repos 1 to 4 |
 | sprites/ | Kenney racing kit tiles in isometric and top-down PNG |
 | textures/ | ambientCG Bricks038 (1K colour, normal GL, roughness JPG) |
 | hdris/ | Poly Haven art studio HDRI (1K .hdr) |
